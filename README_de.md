@@ -413,14 +413,14 @@ decision = gate.authorize(
 | [`automizer-for-claude-desktop`](https://github.com/dev-bricks/automizer-for-claude-desktop) | `dev-bricks` | Prozessstarter & Automationsbrücke für Claude Desktop | Desktop-Agenten-Orchestrierung |
 | [`CareCenter-for-Codex`](https://github.com/dev-bricks/CareCenter-for-Codex) | `dev-bricks` | Pflegedokumentation & klinischer Prozessassistent | Assistive Workflow-Verwaltung |
 | [`companion-for-agy`](https://github.com/ellmos-ai/companion-for-agy) | `ellmos-ai` | PTY-basierter stdout-Capture-Wrapper für agy/Gemini | Multi-Agenten-Subprozess-Steuerung |
-| [`ellmos-scheduler`](https://github.com/ellmos-ai/ellmos-scheduler) | `ellmos-ai` | Deterministischer lokaler Aufgaben- & Job-Scheduler | Aufgabenplanung & Ausführung |
-| [`system-gap-master`](https://github.com/ellmos-ai/system-gap-master) | `ellmos-ai` | System-Paritäts- & Bereitstellungsplan-Verifikation | Paritätsüberprüfung & Health-Probes |
-| [`sqlite-transit-sync`](https://github.com/ellmos-ai/sqlite-transit-sync) | `ellmos-ai` | Offline-First SQLite-Replikation & Synchronisation | Multi-Host-Ledger-Synchronisation |
+| [`ellmos-scheduler`](https://github.com/open201miles/201miles-scheduler) | `ellmos-ai` | Deterministischer lokaler Aufgaben- & Job-Scheduler | Aufgabenplanung & Ausführung |
+| [`system-gap-master`](https://github.com/open201miles/system-gap-master) | `ellmos-ai` | System-Paritäts- & Bereitstellungsplan-Verifikation | Paritätsüberprüfung & Health-Probes |
+| [`sqlite-transit-sync`](https://github.com/open201miles/sqlite-transit-sync) | `ellmos-ai` | Offline-First SQLite-Replikation & Synchronisation | Multi-Host-Ledger-Synchronisation |
 | [`workflowhooker-provenance`](https://github.com/ellmos-ai/workflowhooker-provenance) | `ellmos-ai` | Provenienz-Verfolgung & Workflow-Interceptor | Agenten-Lebenszyklus-Messung |
 | [`memoryhooker-provenance`](https://github.com/ellmos-ai/memoryhooker-provenance) | `ellmos-ai` | Kontextgedächtnis-Injektion & Provenienz | Sitzungsgedächtnis & Abruf |
-| [`ellmos-controlcenter-mcp`](https://github.com/ellmos-ai/ellmos-controlcenter-mcp) | `ellmos-ai` | Gateway & Werkzeug-Orchestrierungs-MCP-Server | MCP-Werkzeug-Koordination |
-| [`ellmos-filecommander-mcp`](https://github.com/ellmos-ai/ellmos-filecommander-mcp) | `ellmos-ai` | Sichere Dateiverwaltung über MCP-Server | Sandboxed Dateioperationen |
-| [`ellmos-codecommander-mcp`](https://github.com/ellmos-ai/ellmos-codecommander-mcp) | `ellmos-ai` | Code-Inspektion & AST-Refactoring-MCP-Server | AST-Code-Transformation |
+| [`ellmos-controlcenter-mcp`](https://github.com/open201miles/controlcenter-mcp) | `ellmos-ai` | Gateway & Werkzeug-Orchestrierungs-MCP-Server | MCP-Werkzeug-Koordination |
+| [`ellmos-filecommander-mcp`](https://github.com/open201miles/filecommander-mcp) | `ellmos-ai` | Sichere Dateiverwaltung über MCP-Server | Sandboxed Dateioperationen |
+| [`ellmos-codecommander-mcp`](https://github.com/open201miles/codecommander-mcp) | `ellmos-ai` | Code-Inspektion & AST-Refactoring-MCP-Server | AST-Code-Transformation |
 | [`WinStorePackager`](https://github.com/file-bricks/WinStorePackager) | `file-bricks` | MSIX-Paketierung & Desktop-App-Deployment | Desktop-App-Distribution |
 | [`ProFiler`](https://github.com/file-bricks/ProFiler) | `file-bricks` | Schneller lokaler Datei-Kategorisierer & Inspektor | Datei-Organisation & Inspektion |
 | [`ExplorerPro`](https://github.com/file-bricks/ExplorerPro) | `file-bricks` | Multi-Tab-Dateimanager mit KI-Tags | Dateinavigation & Asset-Verwaltung |
